@@ -1,20 +1,13 @@
 # Release Process
 
-Use the checklist to prepare a release.
+No GitHub Release is currently published. The current [`WebRotatorV1.15.php`](https://github.com/RamrattanN/WebRotator/blob/main/WebRotatorV1.15.php) is available in the repository.
 
-1. Validate locally.
-php -l WebRotatorV1.15.php
-php -S 127.0.0.1:8080
-  
-Visit the page and test the controls.  
+For a future release:
 
-2. Update `CHANGELOG.md` and bump the base version string in the PHP file if code changed.  
-3. Commit to main.  Tag the release.  
+1. Run `php -l WebRotatorV1.15.php` and test the page locally with `php -S 127.0.0.1:8080`. Verify the controls and footer.
+2. Update `CHANGELOG.md` and the PHP version string if appropriate.
+3. Open a pull request to the protected `main` branch and complete required review and checks before merging.
+4. Tag the merged commit, then publish a GitHub Release with the matching changelog notes and downloadable file if intended.
+5. Deploy the PHP file and verify the displayed version and configuration tag.
 
-git tag -a v1.15 -m "WebRotator 1.15"
-git push origin v1.15
-
-4. Draft a GitHub release from the tag.  Paste the matching changelog entry.  
-5. Upload the PHP file to the server and verify the footer shows the expected version and configuration tag.
-
-See `RELEASE_CHECKLIST.md` in the repo for the full list.
+There is currently no `RELEASE_CHECKLIST.md` in the repository.
